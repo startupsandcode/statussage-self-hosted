@@ -13,4 +13,6 @@ Requires Python 3.11 or later; no packages or hosted accounts are needed.
 
 Checks send HEAD requests, verify TLS, and never follow redirects. They use IPv4 and refuse non-public address results and connect to the address that was checked. Only the local operator can add targets by editing the config file. Deploy with network-level outbound restrictions as additional protection. A redirect or endpoint that does not support HEAD is reported as non-success; configure the final URL. Check history older than 30 days is cleaned up on subsequent check runs. There are no alerts, accounts, or billing in this edition.
 
-No license is granted by this README. Do not assume that public visibility grants redistribution rights.
+## License
+
+This self-hosted edition is released under the [MIT License](LICENSE).
